@@ -13,29 +13,29 @@
 class Calabi < Formula
   desc "Secure tunnels to localhost — HTTPS/TCP/UDP with access control"
   homepage "https://calabi.net"
-  version "2.6.0"
+  version "2.7.0"
   # Set this to the client's real distribution license before publishing.
   # license "Proprietary"
 
   on_macos do
     on_arm do
       url "https://download.calabi.net/latest/calabi-macos-arm64.tar.gz"
-      sha256 "e5260bdba51fd41269b3cab66a91fac14a3e3678e1a2e3d8112b4be8ff4324c6"
+      sha256 "a134d3147a5157fff320f2f6deb9f1cb5224373d1a0886ae7b7811b9dbeea6e3"
     end
     on_intel do
       url "https://download.calabi.net/latest/calabi-macos-amd64.tar.gz"
-      sha256 "720c9b26521853ebb50a9d19c37bb23db75bdd93ad223acac58dffa56c3fa71c"
+      sha256 "ddf04d05ba53d2d1e98e2294833c68e36ba8b178c1842346208f2861e3460801"
     end
   end
 
   on_linux do
     on_arm do
       url "https://download.calabi.net/latest/calabi-linux-arm64.tar.gz"
-      sha256 "d2a7e2839e85feeb7ac9db53bbe9ad8edad4377a7040536165670d4120836b9a"
+      sha256 "c043bf7bc23088cecd6aeeca202dd35e3887b6f08e1ed49f4ac8643492940904"
     end
     on_intel do
       url "https://download.calabi.net/latest/calabi-linux-amd64.tar.gz"
-      sha256 "94c2b90513d6da77862b11ccae7202ae9ac2c6e5a70b28cccaa43dc3f2054df3"
+      sha256 "0ee713df7c57570e9e8a3af73bdfab9583c78cfa1dac971d561fd631119f208c"
     end
   end
 
