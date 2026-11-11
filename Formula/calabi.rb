@@ -11,31 +11,30 @@
 # On each release: bump `version` and replace all four sha256 values (they're in
 # packaging/SHA256SUMS).
 class Calabi < Formula
-  desc "Secure tunnels to localhost — HTTPS/TCP/UDP with access control"
+  desc "Calabi client for development integration and mesh networking"
   homepage "https://calabi.net"
-  version "2.7.0"
-  # Set this to the client's real distribution license before publishing.
-  # license "Proprietary"
+  version "2.8.0"
+  license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://download.calabi.net/latest/calabi-macos-arm64.tar.gz"
-      sha256 "a134d3147a5157fff320f2f6deb9f1cb5224373d1a0886ae7b7811b9dbeea6e3"
+      sha256 "111065cff9e058b6be689dbdccde5e8ef221e602382887dc4d14f50441403aa8"
     end
     on_intel do
       url "https://download.calabi.net/latest/calabi-macos-amd64.tar.gz"
-      sha256 "ddf04d05ba53d2d1e98e2294833c68e36ba8b178c1842346208f2861e3460801"
+      sha256 "17a6300939e09de1861c6c8163f39b442768702dd6c505c78199086b3efbb81f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://download.calabi.net/latest/calabi-linux-arm64.tar.gz"
-      sha256 "c043bf7bc23088cecd6aeeca202dd35e3887b6f08e1ed49f4ac8643492940904"
+      sha256 "d05bf5345294bb02c9803d2fe65c65e6aa6288900548657dd3b202b002c62f77"
     end
     on_intel do
       url "https://download.calabi.net/latest/calabi-linux-amd64.tar.gz"
-      sha256 "0ee713df7c57570e9e8a3af73bdfab9583c78cfa1dac971d561fd631119f208c"
+      sha256 "5ab25e3e7a4a079327e0db0f8bb1b6da8604913b78625441899f606773a03371"
     end
   end
 
