@@ -13,28 +13,28 @@
 class Calabi < Formula
   desc "Calabi client for development integration and mesh networking"
   homepage "https://calabi.net"
-  version "2.12.0"
+  version "2.13.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://download.calabi.net/latest/calabi-macos-arm64.tar.gz"
-      sha256 "7174a1bc47ca1c9c6935e834c3c2d07d31123b06c80f63397388f414d944f0dd"
+      sha256 "aa45a9e1b6ab1621ee0091755d5a312eecde99ebf36476a73a21f9e47d163132"
     end
     on_intel do
       url "https://download.calabi.net/latest/calabi-macos-amd64.tar.gz"
-      sha256 "cdc43de756fd5e843778dca758b3668613add7463a0942231035849d5807f2f3"
+      sha256 "fb9bbe198c988e6b6d951177f265261eda4f4ec33316a32244b50336eb05c84c"
     end
   end
 
   on_linux do
     on_arm do
       url "https://download.calabi.net/latest/calabi-linux-arm64.tar.gz"
-      sha256 "9dca3f7b28de525d797bea8fe42f61c41702f400e6ec680273b5d7e033112eef"
+      sha256 "1cd886b8baab02062b202ff88b55a9e19abce0d531a2c79731a4f38b3665ae81"
     end
     on_intel do
       url "https://download.calabi.net/latest/calabi-linux-amd64.tar.gz"
-      sha256 "b46e09c211397cd7ea47b577a47edd0228c06865a6c5c626c5606e5f345ff01a"
+      sha256 "d82aa35cf2e05fef9f8aebde17f3276d1594c4b9e684e6b27246e82ea17b8fcd"
     end
   end
 
